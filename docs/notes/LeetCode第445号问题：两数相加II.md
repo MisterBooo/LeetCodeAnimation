@@ -66,4 +66,4 @@ class Solution:
 
 
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/fdvu1.png)
+![](../assets/blog/e411ed38e494ff7aba8b.png)

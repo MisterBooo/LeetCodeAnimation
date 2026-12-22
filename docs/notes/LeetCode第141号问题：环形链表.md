@@ -22,7 +22,7 @@
 解释：链表中有一个环，其尾部连接到第二个节点。
 ```
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/vweoq.png)
+![](../assets/blog/1869c60c6fe4c1a59fdc.png)
 
 **示例 2：**
 
@@ -32,7 +32,7 @@
 解释：链表中有一个环，其尾部连接到第一个节点。
 ```
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/kxbrz.png)
+![](../assets/blog/cc15a23b6081e840d87c.png)
 
 **示例 3：**
 
@@ -42,7 +42,7 @@
 解释：链表中没有环。
 ```
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/w3vsg.png)
+![](../assets/blog/034aa9d397f09df7c03f.png)
 
 **进阶：**
 
@@ -59,7 +59,7 @@
 
 ### 动画描述
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/mj4qo.gif)
+![](../assets/blog/9e21babf3f3edcddd63c.gif)
 
 ### 代码实现
 

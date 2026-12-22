@@ -36,7 +36,7 @@
 
 ### 动画描述
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/6kpyu.gif)
+![](../../../docs/assets/blog/480f6e2ffdea6702ca4a.gif)
 
 ### 代码实现
 

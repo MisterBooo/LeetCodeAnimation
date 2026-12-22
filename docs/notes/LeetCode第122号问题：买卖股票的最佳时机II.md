@@ -69,7 +69,7 @@
 
 ### 图片描述
 
-![买卖股票的最佳时机 II](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/nkvdj.png)
+![买卖股票的最佳时机 II](../assets/blog/09933b27435bb35129c9.png)
 
 ### 代码实现
 
@@ -93,7 +93,7 @@ class Solution {
 
 
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/4s1oh.png)
+![](../assets/blog/e411ed38e494ff7aba8b.png)
 
 
 

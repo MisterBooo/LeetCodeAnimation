@@ -29,7 +29,7 @@
 
 ### 动画描述
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/t96zg.gif)
+![](../../../docs/assets/blog/c847ffae57dec0e581b1.gif)
 
 ### 代码实现
 

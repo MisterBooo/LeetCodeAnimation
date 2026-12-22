@@ -67,4 +67,4 @@ public int getImportance(List<Employee> employees, int id) {
 
 
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/wvk3e.png)
+![](../assets/blog/e411ed38e494ff7aba8b.png)

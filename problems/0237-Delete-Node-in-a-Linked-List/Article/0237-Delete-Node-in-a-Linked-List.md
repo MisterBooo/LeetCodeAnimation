@@ -12,7 +12,7 @@
 
 现有一个链表 -- head = [4,5,1,9]，它可以表示为:
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/uv8bw.png)
+![](../../../docs/assets/blog/e0d92e9ab301748a2c0c.png)
 
  
 

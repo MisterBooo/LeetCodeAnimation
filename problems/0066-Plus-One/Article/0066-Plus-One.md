@@ -56,9 +56,9 @@
 
 ### 动画描述
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/iejo0.gif)
+![](../../../docs/assets/blog/f17f6ab86609cad914de.gif)
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/15na7.gif)
+![](../../../docs/assets/blog/ef85f634d273000465e4.gif)
 
 
 

@@ -79,7 +79,7 @@ class Solution {
 
 ### 动画描述
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/bbjtv.gif)
+![](../assets/blog/777a5a190578ebfdbfe1.gif)
 
 ### 代码实现
 
@@ -129,7 +129,7 @@ class Solution {
 
 ### 动画描述
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/8wyb2.gif)
+![](../assets/blog/cf005e0db46615272fed.gif)
 
 ### 代码实现
 

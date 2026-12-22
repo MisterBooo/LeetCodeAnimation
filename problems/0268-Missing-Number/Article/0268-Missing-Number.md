@@ -16,7 +16,7 @@
 
 你的算法应该具有线性时间复杂度。 你可以不使用额外空间来实现吗？
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/i47fw.png)
+![](../../../docs/assets/blog/03b6dae9093b61eb667b.png)
 
 ## 题目解析
 
@@ -32,7 +32,7 @@
 
 将少了一个数的数组与 0 到 n 之间完整的那个数组进行异或处理，因为相同的数字异或会变为了 0 ，那么全部数字异或后，剩下的就是少了的那个数字。
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/el8zt.png)
+![](../../../docs/assets/blog/99b8b49a703e07b0589e.png)
 
 #### 代码实现1
 

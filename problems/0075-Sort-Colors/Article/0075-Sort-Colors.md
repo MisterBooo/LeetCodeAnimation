@@ -40,7 +40,7 @@
 
 ### 动画描述
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/6g5tm.gif)
+![](../../../docs/assets/blog/a787339fb60837a26317.gif)
 
 ### 代码实现
 

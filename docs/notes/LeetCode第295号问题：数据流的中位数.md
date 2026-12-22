@@ -49,7 +49,7 @@ findMedian() -> 2
 
 ### 动画描述
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/slcao.gif)
+![](../assets/blog/d6c22cca0ec4a54cbf4e.gif)
 
 ### 代码实现
 
@@ -91,4 +91,4 @@ class MedianFinder {
 
 
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/k2ihh.gif)
+![](../assets/blog/d6c22cca0ec4a54cbf4e.gif)

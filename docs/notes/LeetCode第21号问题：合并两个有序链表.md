@@ -104,4 +104,4 @@ ListNode* mergeTwoOrderedLists(ListNode* pHead1, ListNode* pHead2){
 
 
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/1ubug.png)
+![](../assets/blog/e411ed38e494ff7aba8b.png)

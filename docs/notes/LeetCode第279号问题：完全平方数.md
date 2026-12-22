@@ -73,7 +73,7 @@ public int numSquares(int n) {
 
 ### 动画描述
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/pf34s.gif)
+![](../assets/blog/d88601becb2f8cbbf5c9.gif)
 
 ### 代码实现
 
@@ -117,4 +117,4 @@ class Solution {
 
 
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/dell9.png)
+![](../assets/blog/e411ed38e494ff7aba8b.png)

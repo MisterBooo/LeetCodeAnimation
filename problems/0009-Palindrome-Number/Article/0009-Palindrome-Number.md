@@ -47,7 +47,7 @@
 
 #### 动画描述
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/ods8b.gif)
+![](../../../docs/assets/blog/903ff0b785e62aee33f5.gif)
 
 #### 代码实现
 
@@ -76,7 +76,7 @@ class Solution {
 
 #### 动画描述
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/v3tkl.gif)
+![](../../../docs/assets/blog/7f89652fb13e69568753.gif)
 
 #### 代码实现
 
@@ -120,7 +120,7 @@ class Solution {
 
 #### 动画描述
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/0siv7.png)
+![](../../../docs/assets/blog/fd82020c65563032e576.png)
 
 #### 代码实现
 

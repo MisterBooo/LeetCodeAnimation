@@ -67,7 +67,7 @@
 
 ### 动画描述
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/xu55u.gif)
+![](../assets/blog/3cd6bc4c8090aae9b3f9.gif)
 
 ### 代码实现
 
@@ -158,4 +158,4 @@ class Solution(object):
 ```
 
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/gkcza.png)
+![](../assets/blog/e411ed38e494ff7aba8b.png)

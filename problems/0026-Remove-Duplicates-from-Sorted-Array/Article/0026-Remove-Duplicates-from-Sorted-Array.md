@@ -62,7 +62,7 @@ for (int i = 0; i < len; i++) {
 
 ### 动画描述
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/4y1ec.gif)
+![](../../../docs/assets/blog/3b4240018359ab8582d7.gif)
 
 
 

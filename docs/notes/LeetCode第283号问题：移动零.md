@@ -32,7 +32,7 @@
 
 动画如下：
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/0eeix.gif)
+![](../assets/blog/0c44d07dff0a9440460d.gif)
 
 代码如下：
 
@@ -68,7 +68,7 @@ public:
 
 动画如下：
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/jodp0.gif)
+![](../assets/blog/ee83220e12a298ad1b5f.gif)
 
 代码如下：
 
@@ -101,7 +101,7 @@ public:
 
 动画如下：
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/gcetr.gif)
+![](../assets/blog/fa77c5054e07f8d44c83.gif)
 代码如下：
 C++ Code：
 
@@ -172,4 +172,4 @@ class Solution:
 
 
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/o6der.png)
+![](../assets/blog/e411ed38e494ff7aba8b.png)

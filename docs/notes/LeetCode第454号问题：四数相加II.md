@@ -41,7 +41,7 @@ D = [ 0, 2]
 
 ### 动画描述
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/dgth9.gif)
+![](../assets/blog/58b7cd80302dde2d1dc6.gif)
 
 ### 代码实现
 
@@ -82,4 +82,4 @@ public:
 
 
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/sx6gy.png)
+![](../assets/blog/e411ed38e494ff7aba8b.png)

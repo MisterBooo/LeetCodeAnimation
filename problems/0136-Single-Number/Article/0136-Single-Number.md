@@ -133,7 +133,7 @@ class Solution(object):
 
 ### 动画再演示
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/5uz1n.gif)
+![](../../../docs/assets/blog/525496e5d82151a46149.gif)
 
 
 

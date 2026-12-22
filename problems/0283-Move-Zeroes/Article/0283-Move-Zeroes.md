@@ -32,7 +32,7 @@
 
 动画如下：
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/0eeix.gif)
+![](../../../docs/assets/blog/0c44d07dff0a9440460d.gif)
 
 代码如下：
 
@@ -68,7 +68,7 @@ public:
 
 动画如下：
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/jodp0.gif)
+![](../../../docs/assets/blog/ee83220e12a298ad1b5f.gif)
 
 代码如下：
 

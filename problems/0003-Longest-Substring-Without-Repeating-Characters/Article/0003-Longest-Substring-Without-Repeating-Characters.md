@@ -31,7 +31,7 @@
 
 ### 动画描述
 
-![动画描述](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/20ahe.gif)
+![动画描述](../../../docs/assets/blog/64a622a86027cb81d425.gif)
 
 ### 代码实现
 

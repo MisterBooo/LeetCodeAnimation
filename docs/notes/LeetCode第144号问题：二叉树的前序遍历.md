@@ -40,7 +40,7 @@
 
 ### 动画描述
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/uu82j.gif)
+![](../assets/blog/4ebf30f181a0b50ad1cc.gif)
 
 ### 代码实现
 
@@ -76,4 +76,4 @@ class Solution {
 
 
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/obddd.png)
+![](../assets/blog/e411ed38e494ff7aba8b.png)

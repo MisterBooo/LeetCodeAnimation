@@ -75,4 +75,4 @@ class Solution {
 
 ```
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/k5tcp.png)
+![](../assets/blog/e411ed38e494ff7aba8b.png)

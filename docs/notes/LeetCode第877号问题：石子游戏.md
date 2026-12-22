@@ -84,7 +84,7 @@
 
 代码如下：
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/af7fm.jpg)
+![](../assets/blog/3f8d4ce7bcdd26dc435b.jpg)
 
 
 
@@ -131,4 +131,4 @@ class Solution {
 
 
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/lnwx8.png)
+![](../assets/blog/e411ed38e494ff7aba8b.png)

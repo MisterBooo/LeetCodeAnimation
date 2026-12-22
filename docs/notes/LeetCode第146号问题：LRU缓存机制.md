@@ -55,7 +55,7 @@ cache.get(4);       // 返回  4
 
 ### 动画描述
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/90896.gif)
+![](../assets/blog/484197fca15ebb8f5eaf.gif)
 
 ### 代码实现
 
@@ -96,4 +96,4 @@ private:
 
 
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/inind.png)
+![](../assets/blog/e411ed38e494ff7aba8b.png)

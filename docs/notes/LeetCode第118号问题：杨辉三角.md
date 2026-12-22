@@ -2,7 +2,7 @@
 
 # 杨辉三角
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/yf0dp.png)
+![](../assets/blog/d8efc3fabfca4effbb75.png)
 
 > 本文首发于公众号「五分钟学算法」，是[图解 LeetCode](https://github.com/MisterBooo/LeetCodeAnimation) 系列文章之一。
 >
@@ -29,7 +29,7 @@
 
 给定一个非负整数 *numRows，*生成杨辉三角的前 *numRows* 行。
 
-![img](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/ehk16.gif)
+![img](../assets/blog/a5acd4ab176580dff41e.gif)
 
 在杨辉三角中，每个数是它左上方和右上方的数的和。
 
@@ -89,7 +89,7 @@ class Solution {
 
 给定一个非负索引 *k*，其中 *k* ≤ 33，返回杨辉三角的第 *k* 行。
 
-![img](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/ehk16.gif)
+![img](../assets/blog/a5acd4ab176580dff41e.gif)
 
 在杨辉三角中，每个数是它左上方和右上方的数的和。
 
@@ -140,7 +140,7 @@ class Solution {
 ## 一个有趣的结论
 
 感兴趣小伙伴的可以搜索一下李永乐讲得抽奖概率相关的视频，里面提及到了很多杨辉三角的神奇特点。
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/ggto5.gif)
+![](../assets/blog/afc441a0053c4c53f4c7.gif)
 
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/bhn6z.png)
+![](../assets/blog/e411ed38e494ff7aba8b.png)

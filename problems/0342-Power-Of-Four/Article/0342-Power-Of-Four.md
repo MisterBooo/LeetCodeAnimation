@@ -81,13 +81,13 @@ class Solution {
 
 将这个二进制数转换成 16 进制表示：0x55555555 。有没有感觉逼格更高点。。。
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/c0s9n.png)
+![](../../../docs/assets/blog/e1dc70e59471ca236fce.png)
 
 
 
 ### 图片描述
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/ux5pa.jpg)
+![](../../../docs/assets/blog/5cdbeff5679c8caff26d.jpg)
 
 ### 代码实现
 

@@ -28,7 +28,7 @@
 
 ### 动画描述
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/lchmg.gif)
+![](../assets/blog/63c38201fee7fb9a7c3e.gif)
 
 ### 代码实现
 

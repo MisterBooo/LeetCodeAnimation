@@ -48,7 +48,7 @@
 
 ### 动画描述
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/2elr5.gif)
+![](../../../docs/assets/blog/70d7da68d7a816e4f6ff.gif)
 
 
 

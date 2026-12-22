@@ -39,7 +39,7 @@
 
 ### 动画描述
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/v17b8.gif)
+![](../../../docs/assets/blog/c1b77fa78ae2bd1f04d5.gif)
 
 ### 代码实现
 

@@ -289,7 +289,7 @@ class Solution {
 
 
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/pr1o6.png)
+![](../assets/blog/e411ed38e494ff7aba8b.png)
 
 
 

@@ -50,7 +50,7 @@ n 最大为 500，可以使用时间复杂度为 O(n^2)的算法。
 
 ### 动画描述
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/0ys9o.gif)
+![](../assets/blog/218732831f2f222242c2.gif)
 
 ### 代码实现
 
@@ -96,4 +96,4 @@ private:
 
 
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/s95kv.png)
+![](../assets/blog/e411ed38e494ff7aba8b.png)

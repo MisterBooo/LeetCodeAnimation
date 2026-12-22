@@ -53,7 +53,7 @@ Deque 继承自 Queue（队列），它的直接实现有 ArrayDeque、LinkedLis
 
 ### 动画描述
 
-![动画描述 Made by Jun Chen](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/8ggd3.gif)
+![动画描述 Made by Jun Chen](../assets/blog/e411ed38e494ff7aba8b.png)
 
 ### 代码实现
 
@@ -89,4 +89,4 @@ class Solution {
 
 
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/jwm9y.gif)
+![](../assets/blog/d6c22cca0ec4a54cbf4e.gif)

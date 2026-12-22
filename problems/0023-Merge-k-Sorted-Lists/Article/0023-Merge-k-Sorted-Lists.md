@@ -24,11 +24,11 @@
 
 **输入**
 
-![图一](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/u2jnp.jpg)
+![图一](../../../docs/assets/blog/8ffed23f68545e1c62ed.jpg)
 
 **输出**
 
-![图二](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/yc4ac.jpg)
+![图二](../../../docs/assets/blog/fe917df53b8c015f2d5b.jpg)
 
 ### 题目解析
 
@@ -44,7 +44,7 @@
 
 ### 动画演示
 
-![动画演示](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/iuxmh.gif)
+![动画演示](../../../docs/assets/blog/484197fca15ebb8f5eaf.gif)
 
 ### 代码实现
 
@@ -136,7 +136,7 @@ class Solution {
 
 这里可以参考 **归并排序 **的分治思想，将这  K 个链表先划分为两个 K/2 个链表，处理它们的合并，然后不停的往下划分，直到划分成只有一个或两个链表的任务，开始合并。
 
-![归并-分治](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/74ush.gif)
+![归并-分治](../../../docs/assets/blog/484197fca15ebb8f5eaf.gif)
 
 ### 代码实现
 

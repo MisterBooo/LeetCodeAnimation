@@ -12,7 +12,7 @@
 
 现有一个链表 -- head = [4,5,1,9]，它可以表示为:
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/uv8bw.png)
+![](../assets/blog/e0d92e9ab301748a2c0c.png)
 
  
 
@@ -49,7 +49,7 @@
 
 ### 动画描述
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/1navy.gif)
+![](../assets/blog/0c73acf4b7bff0adfe5e.gif)
 
 ### 代码实现
 
@@ -76,4 +76,4 @@ public:
 
 
 
-![](https://blog-1257126549.cos.ap-guangzhou.myqcloud.com/blog/f5g8p.png)
+![](../assets/blog/e411ed38e494ff7aba8b.png)
