@@ -159,7 +159,7 @@ function renderTopicIndex(items) {
   }
 
   const sections = Array.from(groups.entries())
-    .sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]))
+    .sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0], "zh-CN"))
     .map(([topic, topicItems]) => {
       const rows = topicItems
         .sort((a, b) => a.leetcodeId - b.leetcodeId)
