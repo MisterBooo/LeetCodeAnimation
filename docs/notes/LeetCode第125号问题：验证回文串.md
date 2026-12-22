@@ -44,7 +44,7 @@
 
 ### 动画描述
 
-![](<https://bucket-1257126549.cos.ap-guangzhou.myqcloud.com/blog/pvbiv.gif>)
+![](../../problems/0125-Valid-Palindrome/Animation/animation.gif)
 
 ### 代码实现
 

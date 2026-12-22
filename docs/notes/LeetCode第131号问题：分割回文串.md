@@ -47,7 +47,7 @@
 
 ### 动画描述
 
-![](<https://bucket-1257126549.cos.ap-guangzhou.myqcloud.com/blog/4r4mw.gif>)
+![](../../problems/0131-Palindrome-Partitioning/Animation/Animation.gif)
 
 ### 代码实现
 

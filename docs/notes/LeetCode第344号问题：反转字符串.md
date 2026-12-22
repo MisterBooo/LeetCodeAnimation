@@ -36,7 +36,7 @@
 
 ### 动画描述
 
-![](<https://bucket-1257126549.cos.ap-guangzhou.myqcloud.com/blog/ariy2.gif>)
+![](../../problems/0344-Reverse-String/Animation/Animation.gif)
 
 ### 代码实现
 
