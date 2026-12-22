@@ -2,3 +2,6 @@
 *.css linguist-language=java
 *.html linguist-language=java
 *.md linguist-language=java
+docs/notes/LeetCode第125号问题：验证回文串.md linguist-language=Markdown
+docs/notes/LeetCode第131号问题：分割回文串.md linguist-language=Markdown
+docs/notes/LeetCode第344号问题：反转字符串.md linguist-language=Markdown
