@@ -55,25 +55,6 @@
      但由于位于左上角的 3x3 宫内有两个 8 存在, 因此这个数独是无效的。
 ```
 
-示例 3:
-
-
-```
-输入: [1,3,5,6], 7
-输出: 4
-```
-
-
-示例 4:
-
-
-```
-输入: [1,3,5,6], 0
-输出: 0
-```
-
-
-
 ## 思路解析
 
 ### 一次遍历法
@@ -83,7 +64,7 @@
 这道题因为需要判断数值是否存在，所以用Hash Map是一个很好的选择。
 因为每一行、每一列、每一格都是需要单独进行判断的，所以需要建立三个长度为9的HashMap数组，分别存放行、列、格的数值。
 
-通过一个二层循环遍历这个9*9的数组,把当前格的数值存放到对应的HashMap中，判断之前是否已经存放过了，如果已经存放过那就退出，返回false，如果是.的话那就跳过，这样只需要遍历一边就可以了。
+遍历棋盘时跳过空格 `.`。如果当前数字已经在所在行、列或九宫格中出现过，就返回 `false`。否则把它记入对应的三个 HashMap，继续检查下一个格子。
 
 ###  动画理解
 
@@ -95,6 +76,8 @@
 ```java
 //时间复杂度：O(n)
 //空间复杂度：O(1)
+import java.util.HashMap;
+
 class Solution {
     public boolean isValidSudoku(char[][] board) {
         HashMap[] row = new HashMap[9];
@@ -107,22 +90,18 @@ class Solution {
         }
         for (int i = 0; i < 9; i++) {
             for (int j = 0; j < 9; j++) {
-                if (board[i][j] == '.') {
+                char digit = board[i][j];
+                if (digit == '.') {
                     continue;
                 }
-                int boxIndex=i / 3 * 3 + j / 3;
-                if ((boolean) row[i].getOrDefault(board[i][j], true)) {
+                int boxIndex = i / 3 * 3 + j / 3;
+                if (row[i].containsKey(digit) || column[j].containsKey(digit)
+                        || box[boxIndex].containsKey(digit)) {
                     return false;
                 }
-                if ((boolean) column[j].getOrDefault(board[i][j], true)) {
-                    return false;
-                }
-                if ((boolean) box[boxIndex].getOrDefault(board[i][j], true)) {
-                    return false;
-                }
-                row[i].put(board[i][j], false);
-                column[j].put(board[i][j], false);
-                box[boxIndex].put(board[i][j], false);
+                row[i].put(digit, true);
+                column[j].put(digit, true);
+                box[boxIndex].put(digit, true);
             }
         }
 
