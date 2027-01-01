@@ -1,10 +1,12 @@
+import java.util.Stack;
+
 class Solution {
     public String decodeString(String s) {
         StringBuilder res = new StringBuilder();
         int multi = 0;
 
-        Stack<Integer> stack_multi = new Stack();
-        Stack<String> stack_res = new Stack();
+        Stack<Integer> stack_multi = new Stack<>();
+        Stack<String> stack_res = new Stack<>();
 
         for (int i = 0; i < s.length(); i++) {
             char c = s.charAt(i);
