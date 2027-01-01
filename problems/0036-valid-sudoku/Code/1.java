@@ -1,3 +1,5 @@
+import java.util.HashMap;
+
 class Solution {
     public boolean isValidSudoku(char[][] board) {
         HashMap[] row = new HashMap[9];
@@ -10,25 +12,21 @@ class Solution {
         }
         for (int i = 0; i < 9; i++) {
             for (int j = 0; j < 9; j++) {
-                if (board[i][j] == '.') {
+                char digit = board[i][j];
+                if (digit == '.') {
                     continue;
                 }
-                int boxIndex=i / 3 * 3 + j / 3;
-                if ((boolean) row[i].getOrDefault(board[i][j], true)) {
+                int boxIndex = i / 3 * 3 + j / 3;
+                if (row[i].containsKey(digit) || column[j].containsKey(digit)
+                        || box[boxIndex].containsKey(digit)) {
                     return false;
                 }
-                if ((boolean) column[j].getOrDefault(board[i][j], true)) {
-                    return false;
-                }
-                if ((boolean) box[boxIndex].getOrDefault(board[i][j], true)) {
-                    return false;
-                }
-                row[i].put(board[i][j], false);
-                column[j].put(board[i][j], false);
-                box[boxIndex].put(board[i][j], false);
+                row[i].put(digit, true);
+                column[j].put(digit, true);
+                box[boxIndex].put(digit, true);
             }
         }
 
         return true;
-	}
+    }
 }
